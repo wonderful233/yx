@@ -1,0 +1,34 @@
+# Keil MDK-ARM build artifacts
+*.uvguix.*
+*.scvd
+*.crf
+*.d
+*.o
+*.axf
+*.hex
+*.bin
+*.htm
+*.lnp
+*.sct
+*.lst
+*.map
+*.iex
+*.dep
+*.bak
+*.Administrator
+JLinkLog.txt
+*.ini
+*.uvoptx
+RTE/
+Listings/
+Objects/
+DebugConfig/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
